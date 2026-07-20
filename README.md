@@ -91,9 +91,8 @@ python app.py
 
 ---
 ## Sample Output
-============================================================
 AI Course Recommendation Agent
-============================================================
+
 
 Student: Rahul
 Goal: AI Engineer
