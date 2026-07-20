@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Rahul",
+    "background": "Computer Science Student",
+    "current_skills": ["Python", "SQL"],
+    "goal": "AI Engineer"
+  },
+  {
+    "name": "Priya",
+    "background": "B.Tech IT Student",
+    "current_skills": ["HTML", "CSS", "JavaScript"],
+    "goal": "Full Stack Developer"
+  },
+  {
+    "name": "Arjun",
+    "background": "B.Com Graduate",
+    "current_skills": ["Excel"],
+    "goal": "Data Analyst"
+  },
+  {
+    "name": "Sneha",
+    "background": "Computer Science Student",
+    "current_skills": ["Networking Basics"],
+    "goal": "Cybersecurity Engineer"
+  }
+]

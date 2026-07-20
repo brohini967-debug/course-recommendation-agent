@@ -1,0 +1,72 @@
+[
+  {
+    "course": "Python Basics",
+    "category": "Programming",
+    "level": "Beginner",
+    "prerequisites": [],
+    "skills": ["Python"]
+  },
+  {
+    "course": "Object-Oriented Programming",
+    "category": "Programming",
+    "level": "Beginner",
+    "prerequisites": ["Python Basics"],
+    "skills": ["OOP"]
+  },
+  {
+    "course": "SQL Fundamentals",
+    "category": "Database",
+    "level": "Beginner",
+    "prerequisites": [],
+    "skills": ["SQL"]
+  },
+  {
+    "course": "Data Structures and Algorithms",
+    "category": "Programming",
+    "level": "Intermediate",
+    "prerequisites": ["Python Basics"],
+    "skills": ["DSA"]
+  },
+  {
+    "course": "Git and GitHub",
+    "category": "Tools",
+    "level": "Beginner",
+    "prerequisites": [],
+    "skills": ["Git"]
+  },
+  {
+    "course": "Machine Learning Basics",
+    "category": "AI",
+    "level": "Intermediate",
+    "prerequisites": ["Python Basics"],
+    "skills": ["Machine Learning"]
+  },
+  {
+    "course": "Deep Learning",
+    "category": "AI",
+    "level": "Advanced",
+    "prerequisites": ["Machine Learning Basics"],
+    "skills": ["Deep Learning"]
+  },
+  {
+    "course": "Natural Language Processing",
+    "category": "AI",
+    "level": "Advanced",
+    "prerequisites": ["Machine Learning Basics"],
+    "skills": ["NLP"]
+  },
+  {
+    "course": "Generative AI",
+    "category": "AI",
+    "level": "Advanced",
+    "prerequisites": ["Deep Learning"],
+    "skills": ["LLMs"]
+  },
+  {
+    "course": "Docker Essentials",
+    "category": "DevOps",
+    "level": "Intermediate",
+    "prerequisites": [],
+    "skills": ["Docker"]
+  }
+]
