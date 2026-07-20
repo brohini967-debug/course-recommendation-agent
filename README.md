@@ -105,6 +105,32 @@ Recommended Learning Path:
 4. Deep Learning
 5. Generative AI
 
+
 ## Author
 
 Rohini Bheemanapalli
+
+---
+
+## Tradeoffs
+
+- Uses a static JSON course catalog for simplicity.
+- Recommendations are generated using the Groq LLM instead of a trained recommendation model.
+- The project is designed as a CLI application to keep setup simple.
+- With more time, I would add a web interface, database support, and semantic search.
+
+---
+
+## Future Improvements
+
+- Streamlit web interface
+- Database integration
+- User authentication
+- Dynamic course catalog
+- Export recommendations to PDF
+
+---
+
+## Output Screenshot
+
+![Output](images/output.png)
