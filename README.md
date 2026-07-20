@@ -131,6 +131,3 @@ Rohini Bheemanapalli
 
 ---
 
-## Output Screenshot
-
-![Output](images/output.png)
