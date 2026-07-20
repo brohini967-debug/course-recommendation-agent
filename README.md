@@ -31,7 +31,6 @@ course-recommendation-agent/
 ├── student_profiles.json
 ├── requirements.txt
 ├── README.md
-├── outputs/
 └── .gitignore
 ```
 
