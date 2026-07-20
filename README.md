@@ -31,8 +31,8 @@ course-recommendation-agent/
 ├── student_profiles.json
 ├── requirements.txt
 ├── README.md
-├── .env
-└── outputs/
+├── outputs/
+└── .gitignore
 ```
 
 ---
@@ -90,6 +90,21 @@ python app.py
 - JSON
 
 ---
+## Sample Output
+============================================================
+AI Course Recommendation Agent
+============================================================
+
+Student: Rahul
+Goal: AI Engineer
+
+Recommended Learning Path:
+
+1. Object-Oriented Programming
+2. Data Structures and Algorithms
+3. Machine Learning Basics
+4. Deep Learning
+5. Generative AI
 
 ## Author
 
